@@ -1,0 +1,215 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Tempo Dance Studio — Move with intention</title>
+  <meta name="description" content="Tempo Dance Studio: classes in contemporary, hip-hop, salsa, ballet and more for every level.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="nav" id="top">
+    <a href="#top" class="logo">tempo<span>.</span></a>
+    <button class="nav-toggle" aria-label="Open menu" aria-expanded="false">☰</button>
+    <nav class="nav-links">
+      <a href="#classes">Classes</a>
+      <a href="#schedule">Schedule</a>
+      <a href="#teachers">Teachers</a>
+      <a href="#pricing">Pricing</a>
+      <a href="#contact" class="btn btn-small">Book a trial</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-text">
+        <p class="eyebrow">Dance studio · All levels welcome</p>
+        <h1>Find your rhythm.<br><em>Keep your tempo.</em></h1>
+        <p class="lead">Contemporary, hip-hop, salsa, ballet and more — taught by working dancers in a bright, friendly studio. Your first class is free.</p>
+        <div class="hero-cta">
+          <a href="#contact" class="btn">Book a free trial</a>
+          <a href="#schedule" class="btn btn-ghost">See the schedule</a>
+        </div>
+        <ul class="stats">
+          <li><strong>12</strong><span>styles</span></li>
+          <li><strong>40+</strong><span>classes a week</span></li>
+          <li><strong>3</strong><span>sprung-floor studios</span></li>
+        </ul>
+      </div>
+      <div class="hero-art" aria-hidden="true">
+        <svg viewBox="0 0 400 400">
+          <defs>
+            <linearGradient id="g1" x1="0" y1="0" x2="1" y2="1">
+              <stop offset="0" stop-color="#ff6b4a"/><stop offset="1" stop-color="#ffb347"/>
+            </linearGradient>
+            <linearGradient id="g2" x1="0" y1="1" x2="1" y2="0">
+              <stop offset="0" stop-color="#5b4bff"/><stop offset="1" stop-color="#b06bff"/>
+            </linearGradient>
+          </defs>
+          <circle class="blob b1" cx="210" cy="190" r="150" fill="url(#g1)"/>
+          <circle class="blob b2" cx="150" cy="260" r="90" fill="url(#g2)" opacity=".85"/>
+          <!-- abstract dancer -->
+          <g class="dancer" fill="none" stroke="#1b1530" stroke-width="10" stroke-linecap="round" stroke-linejoin="round">
+            <circle cx="215" cy="95" r="22" fill="#1b1530" stroke="none"/>
+            <path d="M212 122 L200 215"/>
+            <path d="M208 140 Q250 120 300 80"/>
+            <path d="M206 145 Q160 150 120 115"/>
+            <path d="M200 215 Q240 250 290 245"/>
+            <path d="M200 215 Q185 280 170 340"/>
+          </g>
+          <path class="ribbon" d="M60 330 Q140 280 200 320 T360 300" fill="none" stroke="#fff" stroke-width="6" stroke-linecap="round" opacity=".9"/>
+        </svg>
+      </div>
+    </section>
+
+    <section id="classes" class="section">
+      <div class="section-head">
+        <p class="eyebrow">What we teach</p>
+        <h2>Classes for every kind of mover</h2>
+      </div>
+      <div class="filters" role="tablist">
+        <button class="chip active" data-filter="all">All</button>
+        <button class="chip" data-filter="beginner">Beginner</button>
+        <button class="chip" data-filter="intermediate">Intermediate</button>
+        <button class="chip" data-filter="kids">Kids</button>
+      </div>
+      <div class="cards">
+        <article class="card" data-tags="beginner intermediate">
+          <div class="card-icon c1">〰</div>
+          <h3>Contemporary</h3>
+          <p>Fluid floor work, release technique and expressive choreography.</p>
+          <span class="tag">Beginner · Intermediate</span>
+        </article>
+        <article class="card" data-tags="beginner intermediate kids">
+          <div class="card-icon c2">✦</div>
+          <h3>Hip-Hop</h3>
+          <p>Grooves, foundations and high-energy routines set to current tracks.</p>
+          <span class="tag">All levels · Kids</span>
+        </article>
+        <article class="card" data-tags="beginner">
+          <div class="card-icon c3">♥</div>
+          <h3>Salsa &amp; Bachata</h3>
+          <p>Partner work, timing and social-dance confidence. No partner needed.</p>
+          <span class="tag">Beginner</span>
+        </article>
+        <article class="card" data-tags="beginner intermediate kids">
+          <div class="card-icon c4">◌</div>
+          <h3>Ballet</h3>
+          <p>Barre, centre and technique — the foundation for every other style.</p>
+          <span class="tag">All levels · Kids</span>
+        </article>
+        <article class="card" data-tags="intermediate">
+          <div class="card-icon c5">⚡</div>
+          <h3>Jazz Funk</h3>
+          <p>Sharp, sassy choreography with attitude. Expect to sweat.</p>
+          <span class="tag">Intermediate</span>
+        </article>
+        <article class="card" data-tags="beginner kids">
+          <div class="card-icon c6">☀</div>
+          <h3>Creative Movement</h3>
+          <p>Playful classes for ages 3–6 that build coordination and joy.</p>
+          <span class="tag">Kids</span>
+        </article>
+      </div>
+    </section>
+
+    <section id="schedule" class="section section-alt">
+      <div class="section-head">
+        <p class="eyebrow">This week</p>
+        <h2>Schedule</h2>
+      </div>
+      <div class="days" role="tablist" id="dayTabs"></div>
+      <ul class="schedule" id="scheduleList" aria-live="polite"></ul>
+    </section>
+
+    <section id="teachers" class="section">
+      <div class="section-head">
+        <p class="eyebrow">Meet the team</p>
+        <h2>Teachers who still perform</h2>
+      </div>
+      <div class="teachers">
+        <figure class="teacher">
+          <div class="avatar a1">MR</div>
+          <figcaption><strong>Maya Reyes</strong><span>Contemporary · Ballet</span></figcaption>
+        </figure>
+        <figure class="teacher">
+          <div class="avatar a2">JO</div>
+          <figcaption><strong>Jordan Okafor</strong><span>Hip-Hop · Jazz Funk</span></figcaption>
+        </figure>
+        <figure class="teacher">
+          <div class="avatar a3">LS</div>
+          <figcaption><strong>Lucía Serrano</strong><span>Salsa · Bachata</span></figcaption>
+        </figure>
+        <figure class="teacher">
+          <div class="avatar a4">KT</div>
+          <figcaption><strong>Kai Tanaka</strong><span>Kids · Creative Movement</span></figcaption>
+        </figure>
+      </div>
+    </section>
+
+    <section id="pricing" class="section section-alt">
+      <div class="section-head">
+        <p class="eyebrow">Simple pricing</p>
+        <h2>Dance as much as you like</h2>
+      </div>
+      <div class="plans">
+        <div class="plan">
+          <h3>Drop-in</h3>
+          <p class="price">$22<span>/class</span></p>
+          <ul><li>Any single class</li><li>No commitment</li><li>Valid 30 days</li></ul>
+          <a href="#contact" class="btn btn-ghost">Get started</a>
+        </div>
+        <div class="plan featured">
+          <span class="badge">Most popular</span>
+          <h3>10-Class Pass</h3>
+          <p class="price">$180<span>/pass</span></p>
+          <ul><li>Save $40</li><li>Share with a friend</li><li>Valid 4 months</li></ul>
+          <a href="#contact" class="btn">Get started</a>
+        </div>
+        <div class="plan">
+          <h3>Unlimited</h3>
+          <p class="price">$139<span>/month</span></p>
+          <ul><li>Every class, every week</li><li>Free workshop each month</li><li>Cancel anytime</li></ul>
+          <a href="#contact" class="btn btn-ghost">Get started</a>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="section contact">
+      <div class="contact-info">
+        <p class="eyebrow">Your first class is on us</p>
+        <h2>Book a free trial</h2>
+        <p>Tell us what you'd like to try and we'll save you a spot. Wear comfy clothes, bring water, and arrive 10 minutes early.</p>
+        <address>
+          128 Rhythm Lane, Suite 2<br>
+          Open daily 7am – 10pm<br>
+          <a href="mailto:hello@tempo.example">hello@tempo.example</a>
+        </address>
+      </div>
+      <form class="form" id="trialForm" novalidate>
+        <label>Name<input name="name" required autocomplete="name"></label>
+        <label>Email<input name="email" type="email" required autocomplete="email"></label>
+        <label>Style
+          <select name="style">
+            <option>Contemporary</option><option>Hip-Hop</option><option>Salsa &amp; Bachata</option>
+            <option>Ballet</option><option>Jazz Funk</option><option>Creative Movement (kids)</option>
+          </select>
+        </label>
+        <label>Anything we should know?<textarea name="notes" rows="3"></textarea></label>
+        <button class="btn" type="submit">Reserve my spot</button>
+        <p class="form-msg" id="formMsg" role="status"></p>
+      </form>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <a href="#top" class="logo">tempo<span>.</span></a>
+    <p>© <span id="year"></span> Tempo Dance Studio. Made for moving.</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
